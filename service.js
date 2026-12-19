@@ -2,7 +2,7 @@ var Service = require('node-windows').Service;
 
 // Create a new service object
 var svc = new Service({
-  name:'jawda new hr web service ',
+  name:'scarlet hr web service ',
   description: 'The nodejs.org example web server.',
   script: 'C:/hr/test.js',
   nodeOptions: [
